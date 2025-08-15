@@ -1,0 +1,107 @@
+* {
+      margin: 0;
+        padding: 0;
+          box-sizing: border-box;
+          }
+
+          body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+              background: linear-gradient(135deg, #f8bbd0, #e1bee7);
+                color: #4a148c;
+                  line-height: 1.7;
+                    min-height: 100vh;
+                      padding: 20px;
+                      }
+
+                      .app {
+                        max-width: 1000px;
+                          margin: 0 auto;
+                          }
+
+                          header {
+                            text-align: center;
+                              padding: 30px;
+                                background: rgba(255, 255, 255, 0.9);
+                                  border-radius: 16px;
+                                    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+                                      margin-bottom: 30px;
+                                        backdrop-filter: blur(10px);
+                                        }
+
+                                        header h1 {
+                                          font-size: 2.8rem;
+                                            color: #d81b60;
+                                              margin-bottom: 10px;
+                                              }
+
+                                              header p {
+                                                font-size: 1.1rem;
+                                                  color: #7b1fa2;
+                                                  }
+
+                                                  main {
+                                                    background: white;
+                                                      padding: 20px;
+                                                        border-radius: 12px;
+                                                          box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+                                                          }
+
+                                                          .controls {
+                                                            display: flex;
+                                                              flex-wrap: wrap;
+                                                                gap: 10px;
+                                                                  margin-bottom: 20px;
+                                                                    justify-content: center;
+                                                                    }
+
+                                                                    .controls select,
+                                                                    .controls input,
+                                                                    .controls button {
+                                                                      padding: 10px;
+                                                                        font-size: 1rem;
+                                                                          border: 1px solid #d81b60;
+                                                                            border-radius: 8px;
+                                                                              outline: none;
+                                                                              }
+
+                                                                              .controls input:focus {
+                                                                                border-color: #b0003a;
+                                                                                  box-shadow: 0 0 5px rgba(176, 0, 58, 0.3);
+                                                                                  }
+
+                                                                                  #go-btn {
+                                                                                    background-color: #d81b60;
+                                                                                      color: white;
+                                                                                        cursor: pointer;
+                                                                                        }
+
+                                                                                        #go-btn:hover {
+                                                                                          background-color: #b0003a;
+                                                                                          }
+
+                                                                                          #bible-display {
+                                                                                            line-height: 2;
+                                                                                              font-size: 1.15rem;
+                                                                                                color: #4a148c;
+                                                                                                  white-space: pre-line;
+                                                                                                    text-align: left;
+                                                                                                      padding: 15px;
+                                                                                                        background: #fff8f9;
+                                                                                                          border-radius: 10px;
+                                                                                                            min-height: 200px;
+                                                                                                            }
+
+                                                                                                            footer {
+                                                                                                              text-align: center;
+                                                                                                                margin-top: 40px;
+                                                                                                                  font-size: 0.9rem;
+                                                                                                                    color: #4a148c;
+                                                                                                                      opacity: 0.8;
+                                                                                                                      }
+
+                                                                                                                      @media (max-width: 768px) {
+                                                                                                                        header h1 { font-size: 2.2rem; }
+                                                                                                                          .controls { flex-direction: column; align-items: center; }
+                                                                                                                            #bible-display { font-size: 1.05rem; }
+                                                                                                                            }
+}
